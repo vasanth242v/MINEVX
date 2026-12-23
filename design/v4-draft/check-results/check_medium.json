@@ -1,0 +1,262 @@
+{
+ "custom_parts": {
+  "01 Body": {
+   "mm": [
+    180.0,
+    300.0,
+    90.0
+   ],
+   "cm3": 273.2,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "05 Electronics tray": {
+   "mm": [
+    170.0,
+    196.0,
+    3.0
+   ],
+   "cm3": 90.9,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "06 Top deck": {
+   "mm": [
+    180.0,
+    300.0,
+    3.0
+   ],
+   "cm3": 156.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "07 Front bumper": {
+   "mm": [
+    184.0,
+    3.0,
+    24.0
+   ],
+   "cm3": 13.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "08 Gas sensor carrier": {
+   "mm": [
+    104.0,
+    104.0,
+    3.0
+   ],
+   "cm3": 30.4,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "09 Tower plate": {
+   "mm": [
+    108.0,
+    108.0,
+    3.0
+   ],
+   "cm3": 27.3,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "10 D500 adapter": {
+   "mm": [
+    72.0,
+    72.0,
+    3.0
+   ],
+   "cm3": 15.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "11 Phone holder base": {
+   "mm": [
+    93.8,
+    19.0,
+    77.0
+   ],
+   "cm3": 27.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "14 Phone side jaw L": {
+   "mm": [
+    72.0,
+    23.2,
+    28.0
+   ],
+   "cm3": 6.7,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "14 Phone side jaw R": {
+   "mm": [
+    72.0,
+    23.2,
+    28.0
+   ],
+   "cm3": 6.7,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "12 Phone top clamp": {
+   "mm": [
+    28.0,
+    22.2,
+    41.6
+   ],
+   "cm3": 5.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "13 Tilt bracket L": {
+   "mm": [
+    20.8,
+    38.0,
+    17.0
+   ],
+   "cm3": 4.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "13 Tilt bracket R": {
+   "mm": [
+    20.8,
+    38.0,
+    17.0
+   ],
+   "cm3": 4.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "15 Front motor plate L": {
+   "mm": [
+    3.0,
+    47.0,
+    50.0
+   ],
+   "cm3": 6.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "15 Front motor plate R": {
+   "mm": [
+    3.0,
+    47.0,
+    50.0
+   ],
+   "cm3": 6.1,
+   "bad_edges": 0,
+   "shells": 1
+  }
+ },
+ "pairs_tested": 215,
+ "overlaps_mm3": [
+  [
+   9768.8,
+   "D500 window",
+   "D500 head"
+  ],
+  [
+   699.4,
+   "Phone USB cable",
+   "Phone USB-C plug"
+  ]
+ ],
+ "mk4_bb": [
+  68,
+  [
+   -54.0,
+   -34.0,
+   203.0
+  ],
+  [
+   54.0,
+   74.0,
+   311.0
+  ]
+ ],
+ "phone_bb": [
+  [
+   -80.8,
+   -126.5,
+   145.0
+  ],
+  [
+   80.8,
+   -118.5,
+   218.8
+  ]
+ ],
+ "mk4_pairs": 2,
+ "mk4_overlaps": [],
+ "fully_inside": [],
+ "wheel_fit_mm": {
+  "LF": {
+   "shaft_in_hub": 12.3,
+   "hub_to_boss": 2.7,
+   "tyre_to_boss": 2.7,
+   "tyre_to_screw_heads": 2.0,
+   "axle_z": 50.0,
+   "free_motor_length": 85
+  },
+  "LB": {
+   "shaft_in_hub": 14.8,
+   "hub_to_boss": 0.7,
+   "tyre_to_boss": 0.7,
+   "tyre_to_screw_heads": 4.0,
+   "axle_z": 50.0
+  },
+  "RF": {
+   "shaft_in_hub": 12.3,
+   "hub_to_boss": 2.7,
+   "tyre_to_boss": 2.7,
+   "tyre_to_screw_heads": 2.0,
+   "axle_z": 50.0,
+   "free_motor_length": 85
+  },
+  "RB": {
+   "shaft_in_hub": 14.8,
+   "hub_to_boss": 0.7,
+   "tyre_to_boss": 0.7,
+   "tyre_to_screw_heads": 4.0,
+   "axle_z": 50.0
+  }
+ },
+ "lidar_base_z": 229.0,
+ "lidar_blocked_deg_by_height": {},
+ "camera_xyz": [
+  -62.0,
+  -128.7,
+  201.8
+ ],
+ "camera_blocked_80x54": {},
+ "tilt_hits": {
+  "-20": [],
+  "-15": [],
+  "-10": [],
+  "10": [],
+  "15": [],
+  "20": [],
+  "25": []
+ },
+ "mass_g": 3060,
+ "cg": [
+  0.5,
+  -12.6,
+  79.3
+ ],
+ "envelope": [
+  [
+   -138.0,
+   -159.8,
+   0.2
+  ],
+  [
+   138.0,
+   159.8,
+   264.0
+  ]
+ ]
+}

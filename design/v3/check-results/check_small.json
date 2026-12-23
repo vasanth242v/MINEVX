@@ -1,0 +1,249 @@
+{
+ "custom_parts": {
+  "01 Front body half": {
+   "mm": [
+    180.0,
+    150.0,
+    90.0
+   ],
+   "cm3": 264.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "02 Rear body half": {
+   "mm": [
+    180.0,
+    150.0,
+    90.0
+   ],
+   "cm3": 265.3,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "03 Floor splice": {
+   "mm": [
+    148.0,
+    40.0,
+    3.0
+   ],
+   "cm3": 17.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "04 Side splice L": {
+   "mm": [
+    3.0,
+    40.0,
+    39.0
+   ],
+   "cm3": 4.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "04 Side splice R": {
+   "mm": [
+    3.0,
+    40.0,
+    39.0
+   ],
+   "cm3": 4.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "05 Electronics tray": {
+   "mm": [
+    170.0,
+    196.0,
+    3.0
+   ],
+   "cm3": 92.4,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "06 Top deck": {
+   "mm": [
+    180.0,
+    300.0,
+    3.0
+   ],
+   "cm3": 156.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "07 Front bumper": {
+   "mm": [
+    184.0,
+    19.0,
+    24.0
+   ],
+   "cm3": 73.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "08 Gas sensor carrier": {
+   "mm": [
+    104.0,
+    104.0,
+    3.0
+   ],
+   "cm3": 30.4,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "09 Tower plate": {
+   "mm": [
+    108.0,
+    108.0,
+    4.0
+   ],
+   "cm3": 36.3,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "10 D500 adapter": {
+   "mm": [
+    72.0,
+    72.0,
+    3.0
+   ],
+   "cm3": 15.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "11 Phone holder base": {
+   "mm": [
+    93.8,
+    19.0,
+    77.0
+   ],
+   "cm3": 27.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "14 Phone side jaw L": {
+   "mm": [
+    72.0,
+    23.2,
+    28.0
+   ],
+   "cm3": 6.7,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "14 Phone side jaw R": {
+   "mm": [
+    72.0,
+    23.2,
+    28.0
+   ],
+   "cm3": 6.7,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "12 Phone top clamp": {
+   "mm": [
+    28.0,
+    22.2,
+    41.6
+   ],
+   "cm3": 5.5,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "13 Tilt bracket L": {
+   "mm": [
+    20.8,
+    38.0,
+    17.0
+   ],
+   "cm3": 4.1,
+   "bad_edges": 0,
+   "shells": 1
+  },
+  "13 Tilt bracket R": {
+   "mm": [
+    20.8,
+    38.0,
+    17.0
+   ],
+   "cm3": 4.1,
+   "bad_edges": 0,
+   "shells": 1
+  }
+ },
+ "pairs_tested": 179,
+ "overlaps_mm3": [
+  [
+   9768.8,
+   "D500 window",
+   "D500 head"
+  ],
+  [
+   323.7,
+   "Phone USB cable",
+   "Phone USB-C plug"
+  ]
+ ],
+ "mk4_bb": [
+  68,
+  [
+   -54.0,
+   -34.0,
+   214.0
+  ],
+  [
+   54.0,
+   74.0,
+   322.0
+  ]
+ ],
+ "phone_bb": [
+  [
+   -70.0,
+   -126.5,
+   160.0
+  ],
+  [
+   70.0,
+   -119.5,
+   224.0
+  ]
+ ],
+ "mk4_pairs": 2,
+ "mk4_overlaps": [],
+ "lidar_base_z": 240.0,
+ "lidar_blocked_deg_by_height": {},
+ "camera_xyz": [
+  -51.2,
+  -128.7,
+  207.0
+ ],
+ "camera_blocked_80x54": {},
+ "tilt_hits": {
+  "-20": [],
+  "-15": [],
+  "-10": [],
+  "10": [],
+  "15": [],
+  "20": [],
+  "25": []
+ },
+ "mass_g": 4412,
+ "cg": [
+  0.4,
+  -11.6,
+  97.0
+ ],
+ "envelope": [
+  [
+   -157.0,
+   -174.9,
+   0.1
+  ],
+  [
+   157.0,
+   174.9,
+   275.0
+  ]
+ ]
+}
